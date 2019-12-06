@@ -1,13 +1,13 @@
-###Link
+### Link
 https://nodejs.org/en/download/
 
-###Command line
+### Command line
 node -v
 
-###Move to project folder
+### Move to project folder
 npm init
 
-###package.json
+### package.json
 <pre>
 {	
   "name": "demo",	
@@ -22,9 +22,9 @@ npm init
 }	
 </pre>
 
-###Command line
+### Command line
 npm install -global gulp
-package.json
+`package.json`
 <pre>
 {	
   …	
@@ -35,7 +35,7 @@ package.json
 }	
 </pre>
 
-###Create gulpfile.js
+### Create gulpfile.js
 <pre>
 // Sass configuration		
 var gulp = require('gulp');		
@@ -54,5 +54,5 @@ gulp.task('watch', gulp.series('sass', function(cb) {
 }));		
 </pre>
 
-###Command line
+### Command line
 gulp watch
