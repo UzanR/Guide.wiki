@@ -10,3 +10,7 @@
 # Sprint Grooming vs Sprint Planning
 - Planning: Sự kiện diễn ra với toàn Team nhằm quyết định những tasks nào cần thưc hiện trong Sprint dựa trên độ ưu tiên (priorites) và khả năng (capacity)
 - Grooming (Backlog refinement): Mỗi thành viên thực hiện trên task được giao, có thể trong vòng 30 phút mỗi ngày. Chỉ bao gồm 1 số thành viên tại 1 thời điểm. Các thành viên còn lại tiếp tục công việc. 
+
+# Thời gian
+- Sprint Grooming thường diễn ra trước Sprint Planning, thường là trong cuối sprint hiện tại hoặc ngay sau đó.
+- Sprint Planning thường diễn ra ở đầu của sprint tiếp theo.
