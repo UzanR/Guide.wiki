@@ -22,3 +22,9 @@
 `pyenv global 3.x.x  # Set the global Python version
 pyenv local 3.x.x   # Set the Python version for a specific directory
 `
+
+### install numpy
+`pip3 install numpy`
+
+### install reportlab
+`pip3 install reportlab`
