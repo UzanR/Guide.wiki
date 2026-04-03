@@ -1,3 +1,56 @@
+# Tiết kiệm Token
+---
+
+## 1. Chỉnh sửa prompt thay vì gửi cái mới
+Khi Claude trả lời sai, đừng gửi tin nhắn mới.
+Mỗi tin nhắn mới sẽ khiến nó đọc lại toàn bộ lịch sử.
+Chỉ cần bấm Edit vào tin nhắn ban đầu rồi regenerate.
+
+## 2. Bắt đầu chat mới sau mỗi 20 tin nhắn
+Chi phí token tăng theo từng tin nhắn.
+Nếu cuộc chat quá dài, bạn đang đốt hàng triệu tokens.
+Hãy yêu cầu Claude tóm tắt cuộc trò chuyện rồi bắt đầu chat mới.
+
+3. Gom câu hỏi vào một tin nhắn duy nhất
+Ba prompt riêng biệt = ba lần load context.
+Hãy gộp tất cả yêu cầu vào một prompt duy nhất.
+Bạn sẽ tiết kiệm tokens và nhận câu trả lời tốt hơn.
+
+4. Tải file dùng nhiều lần vào Projects
+Đừng upload cùng một file PDF vào nhiều cuộc chat.
+Hãy upload một lần vào Project để nó được cache.
+Mọi cuộc hội thoại mới trong project đó sẽ không tốn thêm tokens.
+
+5. Thiết lập Memory và User Preferences một lần
+Chat mới thường tốn tokens cho phần thiết lập và vai trò.
+Vào Settings → Memory và User Settings.
+Lưu vai trò và phong cách một lần để tự động áp dụng.
+
+6. Tắt các tính năng không dùng
+Web search và Advanced Thinking làm tăng tokens cho mỗi câu trả lời.
+Nếu bạn chỉ đang viết nội dung, hãy tắt Search và Tools.
+Giữ Advanced Thinking ở trạng thái tắt mặc định.
+
+7. Dùng Haiku cho các tác vụ đơn giản
+Kiểm tra ngữ pháp hay dịch nhanh không cần model nặng.
+Haiku xử lý tốt với chi phí thấp hơn nhiều.
+Dùng nó cho bản nháp để tiết kiệm ngân sách cho việc lớn.
+
+8. Phân bổ công việc trong ngày
+Hệ thống dùng cửa sổ 5 giờ xoay vòng.
+Nó không reset vào nửa đêm.
+Hãy chia ngày thành vài phiên làm việc để giới hạn được làm mới.
+
+9. Làm việc vào giờ thấp điểm
+Giờ cao điểm khiến bạn nhanh hết giới hạn hơn.
+Chạy các tác vụ nặng vào buổi tối hoặc cuối tuần để tối ưu.
+Cùng một truy vấn nhưng khác thời điểm = chi phí khác nhau.
+
+10. Bật Extra Usage làm phương án dự phòng
+Bật tính năng Overage trong phần Usage settings.
+Claude sẽ chuyển sang trả phí theo mức dùng khi bạn đạt giới hạn.
+Đặt giới hạn chi tiêu để tránh hóa đơn bất ngờ và giữ công việc không bị gián đoạn.
+
 # Cách viết prompt (Claude Tips)
 
 ---
