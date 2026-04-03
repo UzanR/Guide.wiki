@@ -1,12 +1,12 @@
 # Tiết kiệm Token
 ---
 
-## 1. Chỉnh sửa prompt thay vì gửi cái mới
+1. Chỉnh sửa prompt thay vì gửi cái mới
 Khi Claude trả lời sai, đừng gửi tin nhắn mới.
 Mỗi tin nhắn mới sẽ khiến nó đọc lại toàn bộ lịch sử.
 Chỉ cần bấm Edit vào tin nhắn ban đầu rồi regenerate.
 
-## 2. Bắt đầu chat mới sau mỗi 20 tin nhắn
+2. Bắt đầu chat mới sau mỗi 20 tin nhắn
 Chi phí token tăng theo từng tin nhắn.
 Nếu cuộc chat quá dài, bạn đang đốt hàng triệu tokens.
 Hãy yêu cầu Claude tóm tắt cuộc trò chuyện rồi bắt đầu chat mới.
